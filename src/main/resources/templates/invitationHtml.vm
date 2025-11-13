@@ -1,0 +1,26 @@
+<html>
+<body>
+<div style="margin-bottom: 40px;">
+
+    <p>To<br/>
+        #if($person.gender.toString() == "MALE")
+            Mr
+        #else
+            Ms
+        #end
+        $person.firstName $person.name<br/>
+        $person.address.number $person.address.street<br/>
+        $person.address.town
+    </p>
+
+    <p>Dear $person.firstName,</p>
+
+    <p>I would like to invite you to a party this Saturday, 8PM at my place.</p>
+
+    <p>Cheers,<br/>me</p>
+
+    <hr/>
+
+</div>
+</body>
+</html>
